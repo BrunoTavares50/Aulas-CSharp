@@ -129,3 +129,73 @@
 // Console.WriteLine($"O nome do filme digitado é: {nome_filme}");
 // Console.WriteLine($"O ano de lançamento do filme digitado é: {ano_filme}");
 // Console.WriteLine($"A duração(em minutos) do filme digitado é: {duracao_filme} minutos");
+
+//* ============================================================================================
+//!Exercicios de operadores
+
+//!Exercicio 1
+//! Área do retângulo. Seu programa deve ler a largura e altura (double) de um retângulo e calcular a área: largura * altura.
+
+// Console.WriteLine($"Digite a altura: ");
+// var altura = Console.ReadLine()!;
+
+// Console.WriteLine($"Digite a largura: ");
+// var largura = Console.ReadLine()!;
+
+// Console.WriteLine($"A área do retângulo é de: {double.Parse(altura) * double.Parse(largura)}");
+
+//!Exercicio 2
+//! Média simples. Leia 3 notas (float/double) e exiba a média com 2 casas decimais.
+
+// Console.WriteLine($"Digite a 1ª nota: ");
+// var nota1 = Console.ReadLine()!;
+
+// Console.WriteLine($"Digite a 2ª nota: ");
+// var nota2 = Console.ReadLine()!;
+
+// Console.WriteLine($"Digite a 3ª nota: ");
+// var nota3 = Console.ReadLine()!;
+
+// double media = (double.Parse(nota1) + double.Parse(nota2) + double.Parse(nota3)) / 3;
+// Console.WriteLine($"A média das notas é de: {media:F2}");
+
+//!Exercicio 3
+//! Conversor de tempo. O usuário deve informar uma quantidade de tempo em segundos (int) e seu programa deve converter para o total de horas, minutos e segundos equivalentes (ex.: hh:mm:ss).
+
+// Console.WriteLine($"Insira a quantidade de tempo em segundos: ");
+// var tempo = int.Parse(Console.ReadLine()!);
+
+// int hora = tempo / 3600;
+// int minuto = (tempo % 3600) / 60;
+// int segundo = (minuto % 60);
+
+// Console.WriteLine($"{hora:D2}:{minuto:D2}:{segundo:D2}");
+
+//!Exercicio 4
+//! IMC (Índice de Massa Corporal). Leia um valor para peso (kg, double) e outro para altura (m, double). Calcule IMC = peso/altura². Use double.TryParse e formate com 2 casas.
+
+// Console.WriteLine($"Digite seu peso(em kg): ");
+// var peso = double.Parse(Console.ReadLine()!);
+
+// Console.WriteLine($"Digite sua altura(em m): ");
+// var altura = double.Parse(Console.ReadLine()!);
+
+// double imc = peso / (altura * altura);
+
+// Console.WriteLine($"O IMC é: {imc:F2}");
+
+//!Exercicio 5
+//! Moedas Leia um valor em reais (R$) e exiba:
+//! o valor total digitado pelo usuário, com 10% de desconto aplicado;
+//! o valor total digitado pelo usuário, com 7% de acréscimo.
+
+// Console.Write("Insira um valor em reais: R$ ");
+// var valor = double.Parse(Console.ReadLine()!);
+
+// double desconto = valor * 0.10;
+// double total_desconto = valor - desconto;
+
+// double acrescimo = valor * 0.07;
+// double total_acrescimo = valor + acrescimo;
+
+// Console.WriteLine($"O valor total com 10% de desconto aplicado é de: R${total_desconto}\ne o valor total com 7% de acréscimo é de: R${total_acrescimo}");
